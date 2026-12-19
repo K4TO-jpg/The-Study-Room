@@ -42,14 +42,14 @@ first task: reserve a seat at an event.
 
 | Role | Member | Works in a pair with |
 | --- | --- | --- |
-| Releases and repository | TODO: name | TODO: name |
-| Content model and data | TODO: name | TODO: name |
-| The informational task | TODO: name | TODO: name |
-| The transactional task | TODO: name | TODO: name |
-| Design and accessibility | TODO: name | TODO: name |
-| Research and testing | TODO: name | TODO: name |
+| Releases and repository | TODO: Luka | TODO: Cato |
+| Content model and data | TODO: Luka | TODO: Cato |
+| The informational task | TODO: Julia | TODO: Kato |
+| The transactional task | TODO: Kato | TODO: Julia |
+| Design and accessibility | TODO: Cato | TODO: Luka |
+| Research and testing | TODO: Cato | TODO: Luka |
 
-- **How we share the roles:** TODO: "As the course's default for our team size", or how you do it differently, and why
+- **How we share the roles:** TODO: We follow the default role distribution but pair differently
 
 ## How we communicate
 
@@ -64,10 +64,10 @@ chat.
 
 </td></tr></table>
 
-- **Where we talk:** TODO: a chat, a call, in person
-- **How quickly we answer a teammate:** TODO:
-- **When and how long we meet:** TODO:
-- **Where we write down what we agreed:** TODO:
+- **Where we talk:** TODO: Our instagram group chat
+- **How quickly we answer a teammate:** TODO: within 24 hours
+- **When and how long we meet:** TODO: Once a week for 1 hour
+- **Where we write down what we agreed:** TODO: In our instagram group chat 
 
 ## How we decide
 
@@ -81,10 +81,10 @@ team. If we cannot agree in one meeting, the role holder decides and writes a de
 
 </td></tr></table>
 
-- **What a role holder decides alone:** TODO:
-- **What needs the pair:** TODO:
-- **What needs the whole team:** TODO:
-- **How we settle a disagreement, and when we write a decision record:** TODO:
+- **What a role holder decides alone:** TODO: Small decisions within their own responsibilities, while keeping the team informed.
+- **What needs the pair:** TODO: Decisions about shared tasks and how to divide the work.
+- **What needs the whole team:** TODO: Important changes to the website, requirements and user tasks.
+- **How we settle a disagreement, and when we write a decision record:** TODO: We discuss the issue and try to reach an agreement. If we cannot agree, we vote. We write decision records for important decisions.
 
 ## When a pull request is done
 
@@ -109,7 +109,7 @@ The author of a pull request merges it when all of this is true:
 
 We ask a teammate for a review when the author is not sure of a change.
 
-TODO: keep this list or change it, add your own rules, then delete this line.
+
 
 ## The AI note
 
@@ -129,7 +129,8 @@ Every pull request has the section *AI note: what I asked AI, and what I checked
 heading. The note is one or two lines and has two parts: *What I asked AI* and *What I checked*. When
 no AI tool was used, the note says "No AI used".
 
-- **How we check what an AI tool wrote before we use it:** TODO:
+- **How we check what an AI tool wrote before we use it:** TODO: We read and understand the suggested code, review its changes, run the required checks and test the result on the preview. We only report checks that we actually performed.
+
 
 ## When someone stops contributing
 
@@ -145,9 +146,9 @@ and update this agreement.
 
 </td></tr></table>
 
-- **What counts as stopping for us:** TODO: for example no answer for a number of days, or a task left open after its date
-- **What the pair does first:** TODO:
-- **What the whole team does next:** TODO: with a new task and a date
+- **What counts as stopping for us:** TODO: A member does not respond for two working day or fails to complete a task by its agreed deadline.
+- **What the pair does first:** TODO: The pair partner contacts the member directly to discuss the problem.
+- **What the whole team does next:** TODO:  We discuss the situation together and agree on a new task and deadline.
 - **How we record what happened:** We change this agreement when we share the roles or the work again.
 
 ## Agreed by
@@ -164,7 +165,7 @@ member. Update the agreement when a member leaves or joins, or when the roles ch
 
 | Member | Date |
 | --- | --- |
-| TODO: name | TODO: date |
-| TODO: name | TODO: date |
-| TODO: name | TODO: date |
-| TODO: name | TODO: date |
+| TODO: Luka | TODO: 19/12/26 |
+| TODO: Cato | TODO:  |
+| TODO: Julia | TODO:  |
+| TODO: Kato | TODO:  |
