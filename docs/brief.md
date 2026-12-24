@@ -30,10 +30,10 @@ made-up city library. It runs author talks, a reading group and story hours for 
 
 </td></tr></table>
 
-- **The promise:** TODO: [Your service] helps [who] to [do what], so that [what the organisation gets].
-- **Who runs it:** TODO:
-- **What it offers:** TODO:
-- **Real or made up:** TODO:
+- **The promise:** TODO: The study room helps students reserve an individual study place during the exam period, so that the organisation can manage occupancy and prevent overcrowding..
+- **Who runs it:** TODO: The Study Room, an independent student study service.
+- **What it offers:** TODO: Free individual study places in a shared study hall during the exam period.
+- **Real or made up:** TODO: A fictional organisation created for this course project.
 
 ## Its users
 
@@ -53,17 +53,17 @@ count them at two events.
 
 | Kind of user | What they come to do | What they have when it is done |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| TODO: Student | TODO: Find information about the study hall and reserve an individual study place. | TODO: A confirmed study place and the information needed for their visit. |
+| TODO: Study hall coordinator | TODO: View bookings and monitor occupancy. | TODO: A clear overview of reservations and remaining capacity. |
 
 | Comparable site (its address) | Date we looked | One thing we learned from it |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| TODO: Blokmap (https://blokmap.com/) | TODO: 24 December 2026 | TODO: Showing the availability of study places. |
+| TODO: Brik (https://brik.be/) | TODO: 24 December 2026 | TODO: Providing clear information about study locations, opening hours and facilities |
 
 | What we do not know yet | How and when we will find out |
 | --- | --- |
-| TODO: | TODO: |
+| TODO: Which study time slots do students prefer during the exam period? | TODO: Ask students before finalising the booking system. |
 
 ## The two tasks, ranked
 
@@ -88,16 +88,16 @@ tells the library how many people are coming.
 
 </td></tr></table>
 
-1. **Task 1 (the primary task):** TODO: the task, as an action
-   - **Type:** TODO: informational, transactional, application or platform
-   - **Outcome:** TODO: what the user has when it is done
-   - **When it fails:** TODO: what users lose
-2. **Task 2:** TODO: the task, as an action
-   - **Type:** TODO: informational, transactional, application or platform
-   - **Outcome:** TODO: what the user has when it is done
-   - **When it fails:** TODO: what users lose
+1. **Task 1 (the primary task):** TODO: Reserve an individual study place.
+   - **Type:** TODO: Transactional
+   - **Outcome:** TODO: The student selects a date and time slot, enters their name, e-mail address and student number, and receives confirmation of a saved booking without exceeding the study hall's capacity.
+   - **When it fails:** TODO: Students cannot secure a study place, and the organisation cannot reliably manage occupancy.
+2. **Task 2:** TODO: Find information about the study hall.
+   - **Type:** TODO: Informational
+   - **Outcome:** TODO: The student knows the location, opening hours, capacity and available facilities of the study hall.
+   - **When it fails:** TODO: Students cannot properly prepare for their visit.
 
-**Why task 1 must work first:** TODO: two or three sentences
+**Why task 1 must work first:** TODO: The main purpose of The Study Room is to help students secure a study place and prevent overcrowding. Without a working booking system, the organisation cannot manage occupancy reliably, even if all information is available.
 
 ## Constraints
 
@@ -114,7 +114,7 @@ people, time and budget. If you have nothing to add, write "None".
 - Test data only: made-up names, e-mail addresses and bookings, never real personal data.
 - No payments.
 - Free plans only.
-- TODO: add any other constraint your project has, or write "None".
+- TODO: The study hall has a maximum capacity of 200 students per time slot.
 
 ## Not in this version
 
@@ -131,5 +131,5 @@ events are full more than a week before they take place.
 
 | Left out | Why | We look at it again when |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| TODO:  Waiting list | TODO:The initial version focuses on direct reservations within the available capacity. | TODO:The study hall regularly reaches its maximum capacity. |
+| TODO: Student accounts | TODO: Students can make a reservation without creating an account. | TODO: Students make frequent reservations and want to save their personal details for future bookings.|
