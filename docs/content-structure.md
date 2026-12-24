@@ -2,7 +2,7 @@ For teams; a learner working alone can delete this file.
 
 # Content and structure
 
-Written by: Luka
+Written by: Luka en Cato
 
 What content your site holds and how it is organised. It is read by everyone who adds a page or a
 field, so the site keeps one structure.
@@ -43,13 +43,14 @@ list and each event's page. Status: checked.
 </td></tr></table>
 
 | Content | User question | Source | Kept up to date by (a role) | Pages | Status |
-| Available booking dates and time slots during the exam period. Exact dates and times are still to be determined.| When can I reserve a study place?|the study hall schedule |Study hall coordinator |Booking page | TODO: to write|
-| Maximum capacity of 200 study places and the number of remaining places per time slot.|Are there still study places available for my preferred time slot? |the saved reservations for each time slot. |Study hall coordinator |Booking page |to write |
-| Required reservation details: name, e-mail address and student number. Only made-up personal details may be used. | What information do I need to provide to reserve a study place? | The team's D1 brief and the course's privacy constraints. | Study hall coordinator | Booking page | to write |
-| Reservation confirmation with the selected date and time slot. | Has my reservation been saved successfully? | The team's D1 brief and the saved reservation. | Study hall coordinator | Confirmation page | to write |
-| Location and opening hours of the study hall. Exact address and opening hours are still to be determined. | Where is the study hall and when is it open? | The team's agreed study hall information, still to be defined. | Study hall coordinator | Study hall information page | to write |
-| Available facilities and general information about The Study Room. Exact facilities are still to be determined. | What facilities are available and what does The Study Room offer? | The team's D1 brief and the agreed list of facilities, still to be defined. | Study hall coordinator | Home page and study hall information pages | to write |
-| Privacy information about stored reservation details and the use of made-up personal data. | What happens to my personal information? | The course's privacy constraints and the reservation form fields. | Study hall coordinator | Privacy page and booking page | to write |
+| --- | --- | --- | --- | --- | --- |
+| Available booking dates and time slots during the exam period. Exact dates and times are still to be determined. | When can I reserve a study place? | The study hall schedule | Study hall coordinator | Booking page | to write |
+| Maximum capacity of 200 study places and the number of remaining places per time slot. | Are there still study places available for my preferred time slot? | The saved reservations for each time slot | Study hall coordinator | Booking page | to write |
+| Required reservation details: name, e-mail address and student number. Only made-up personal details may be used. | What information do I need to provide to reserve a study place? | The team's D1 brief and the course's privacy constraints | Study hall coordinator | Booking page | to write |
+| Reservation confirmation with the selected date and time slot. | Has my reservation been saved successfully? | The team's D1 brief and the saved reservation | Study hall coordinator | Confirmation page | to write |
+| Location and opening hours of the study hall. Exact address and opening hours are still to be determined. | Where is the study hall and when is it open? | The team's agreed study hall information, still to be defined | Study hall coordinator | Study hall information page | to write |
+| Available facilities and general information about The Study Room. Exact facilities are still to be determined. | What facilities are available and what does The Study Room offer? | The team's D1 brief and the agreed list of facilities, still to be defined | Study hall coordinator | Home page and study hall information pages | to write |
+| Privacy information about stored reservation details and the use of made-up personal data. | What happens to my personal information? | The course's privacy constraints and the reservation form fields | Study hall coordinator | Privacy page and booking page | to write |
 
 ## Content model
 
@@ -74,12 +75,14 @@ event's page lists its speakers, and each speaker's page lists their events.
 </td></tr></table>
 
 | Collection | Its fields |
+| --- | --- |
 | Time slots | Date, start time, end time, capacity (maximum 200) |
 | Bookings | Name, e-mail address, student number, time slot |
 | Facilities | Name, slug, description, image, facility categories |
 | Facility categories | Name, slug, description |
 
 | Relation between | One-to-many or many-to-many |
+| --- | --- |
 | Time slots and Bookings | One-to-many: one time slot can have multiple bookings, up to its capacity of 200 places. Each booking belongs to one time slot. |
 | Facilities and Facility categories | Many-to-many: one facility can belong to multiple categories, and one category can contain multiple facilities. |
 
@@ -103,6 +106,7 @@ event's page (`/events/<slug>`), which shows the seats left and the reservation 
 </td></tr></table>
 
 | Page | Address | Its job | Leads to |
+| --- | --- | --- | --- |
 | Home | `/` | Introduces The Study Room and its services. | Booking, Study hall, Facilities, FAQ |
 | Book a study place | `/booking` | Shows available time slots and allows students to reserve a study place. | Booking confirmation, Privacy |
 | Study hall | `/study-hall` | Provides information about the location, opening hours and capacity. | Booking, Facilities |
@@ -112,9 +116,10 @@ event's page (`/events/<slug>`), which shows the seats left and the reservation 
 | FAQ | `/faq` | Answers frequently asked questions about reservations, opening hours, study hall rules and facilities. | Booking, Study hall, Facilities |
 
 | Page that does not count | Address |
+| --- | --- |
 | The confirmation page | `/booking/confirmation` |
 | The privacy page | `/privacy` |
-| The not-found page | A non-existing address displays a 404 page with a link back to the home page. |
+| The not-found page | Any non-existing address (404) |
 
 ## Navigation labels
 
