@@ -166,6 +166,6 @@ member. Update the agreement when a member leaves or joins, or when the roles ch
 | Member | Date |
 | --- | --- |
 | TODO: Luka | TODO: 19/12/26 |
-| TODO: Cato | TODO:  |
-| TODO: Julia | TODO:  |
-| TODO: Kato | TODO:  |
+| TODO: Cato | TODO: 19/12/26  |
+| TODO: Julia | TODO: 19/12/26  |
+| TODO: Kato | TODO: 19/12/26  |
