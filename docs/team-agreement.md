@@ -42,14 +42,14 @@ first task: reserve a seat at an event.
 
 | Role | Member | Works in a pair with |
 | --- | --- | --- |
-| Releases and repository | TODO: Luka | TODO: Cato |
-| Content model and data | TODO: Luka | TODO: Cato |
-| The informational task | TODO: Julia | TODO: Kato |
-| The transactional task | TODO: Kato | TODO: Julia |
-| Design and accessibility | TODO: Cato | TODO: Luka |
-| Research and testing | TODO: Cato | TODO: Luka |
+| Releases and repository | Luka | Cato |
+| Content model and data | Luka | Cato |
+| The informational task | Julia | Kato |
+| The transactional task | Kato | Julia |
+| Design and accessibility | Cato | Luka |
+| Research and testing | Cato | Luka |
 
-- **How we share the roles:** TODO: We follow the default role distribution but pair differently
+- **How we share the roles:**  We follow the default role distribution but pair differently
 
 ## How we communicate
 
@@ -64,10 +64,10 @@ chat.
 
 </td></tr></table>
 
-- **Where we talk:** TODO: Our instagram group chat
-- **How quickly we answer a teammate:** TODO: within 24 hours
-- **When and how long we meet:** TODO: Once a week for 1 hour
-- **Where we write down what we agreed:** TODO: In our instagram group chat 
+- **Where we talk:**  Our instagram group chat
+- **How quickly we answer a teammate:**  within 24 hours
+- **When and how long we meet:**  Once a week for 1 hour
+- **Where we write down what we agreed:**  In our instagram group chat 
 
 ## How we decide
 
@@ -81,10 +81,10 @@ team. If we cannot agree in one meeting, the role holder decides and writes a de
 
 </td></tr></table>
 
-- **What a role holder decides alone:** TODO: Small decisions within their own responsibilities, while keeping the team informed.
-- **What needs the pair:** TODO: Decisions about shared tasks and how to divide the work.
-- **What needs the whole team:** TODO: Important changes to the website, requirements and user tasks.
-- **How we settle a disagreement, and when we write a decision record:** TODO: We discuss the issue and try to reach an agreement. If we cannot agree, we vote. We write decision records for important decisions.
+- **What a role holder decides alone:**  Small decisions within their own responsibilities, while keeping the team informed.
+- **What needs the pair:**  Decisions about shared tasks and how to divide the work.
+- **What needs the whole team:**  Important changes to the website, requirements and user tasks.
+- **How we settle a disagreement, and when we write a decision record:**  We discuss the issue and try to reach an agreement. If we cannot agree, we vote. We write decision records for important decisions.
 
 ## When a pull request is done
 
@@ -129,7 +129,7 @@ Every pull request has the section *AI note: what I asked AI, and what I checked
 heading. The note is one or two lines and has two parts: *What I asked AI* and *What I checked*. When
 no AI tool was used, the note says "No AI used".
 
-- **How we check what an AI tool wrote before we use it:** TODO: We read and understand the suggested code, review its changes, run the required checks and test the result on the preview. We only report checks that we actually performed.
+- **How we check what an AI tool wrote before we use it:**  We read and understand the suggested code, review its changes, run the required checks and test the result on the preview. We only report checks that we actually performed.
 
 
 ## When someone stops contributing
@@ -146,9 +146,9 @@ and update this agreement.
 
 </td></tr></table>
 
-- **What counts as stopping for us:** TODO: A member does not respond for two working day or fails to complete a task by its agreed deadline.
-- **What the pair does first:** TODO: The pair partner contacts the member directly to discuss the problem.
-- **What the whole team does next:** TODO:  We discuss the situation together and agree on a new task and deadline.
+- **What counts as stopping for us:**  A member does not respond for two working day or fails to complete a task by its agreed deadline.
+- **What the pair does first:** The pair partner contacts the member directly to discuss the problem.
+- **What the whole team does next:**  We discuss the situation together and agree on a new task and deadline.
 - **How we record what happened:** We change this agreement when we share the roles or the work again.
 
 ## Agreed by
@@ -165,7 +165,7 @@ member. Update the agreement when a member leaves or joins, or when the roles ch
 
 | Member | Date |
 | --- | --- |
-| TODO: Luka | TODO: 19/12/26 |
-| TODO: Cato | TODO: 19/12/26  |
-| TODO: Julia | TODO: 19/12/26  |
-| TODO: Kato | TODO: 19/12/26  |
+| Luka | 19/12/26 |
+| Cato | 19/12/26  |
+| Julia | 19/12/26  |
+| Kato | 19/12/26  |
