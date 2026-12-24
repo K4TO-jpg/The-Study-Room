@@ -1,4 +1,5 @@
 # Project brief
+**Written by:** Luka, Cato, Kato and Julia
 
 The short description of your site: who it is for and what it does. Its reader has never seen your
 site, so write what a stranger needs to understand it. Keep the brief
