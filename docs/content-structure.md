@@ -2,7 +2,7 @@ For teams; a learner working alone can delete this file.
 
 # Content and structure
 
-Written by: Luka en Cato
+Written by: Luka,Cato and Kato
 
 What content your site holds and how it is organised. It is read by everyone who adds a page or a
 field, so the site keeps one structure.
@@ -154,14 +154,15 @@ steps on the live site without asking you.
 
 </td></tr></table>
 
-**Task 1:** TODO: the name of your primary task
 
-1. TODO: the page, what the user does, and what they see next
-2. TODO: the next step
-3. TODO: the last step, which is the outcome of the task
+**Task 1:** Reserve an individual study place.
 
-**Task 2:** TODO: the name of your second task
+1. On the home page (`/`), the student selects "Book a study place" in the main menu.
+2. On the booking page (`/booking`), the student views the available dates and time slots, selects one with available capacity, and enters their name, e-mail address and student number.
+3. The student submits the booking and sees a confirmation page (`/booking/confirmation`) showing the selected date and time slot and confirming that the booking has been saved.
 
-1. TODO: the page, what the user does, and what they see next
-2. TODO: the next step
-3. TODO: the last step, which is the outcome of the task
+**Task 2:** Find information about the study hall.
+
+1. On the home page (`/`), the student selects "Study hall" in the main menu.
+2. On the study hall page (`/study-hall`), the student finds the location, opening hours and maximum capacity.
+3. The student selects "Facilities" to view the available facilities and has the information needed to prepare for their visit.
