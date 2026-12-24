@@ -31,7 +31,7 @@ made-up city library. It runs author talks, a reading group and story hours for 
 
 </td></tr></table>
 
-- **The promise:** The study room helps students reserve an individual study place during the exam period, so that the organisation can manage occupancy and prevent overcrowding..
+- **The promise:** The study room helps students reserve an individual study place during the exam period, so that the organisation can manage occupancy and prevent overcrowding.
 - **Who runs it:** The Study Room, an independent student study service.
 - **What it offers:** Free individual study places in a shared study hall during the exam period.
 - **Real or made up:** A fictional organisation created for this course project.
@@ -64,8 +64,6 @@ count them at two events.
 
 | What we do not know yet | How and when we will find out |
 | --- | --- |
-| Which study time slots do students prefer during the exam period? | TODO: Ask students before finalising the booking system. |
-
 ## The two tasks, ranked
 
 <table width="100%"><tr></tr><tr><td>
@@ -116,6 +114,7 @@ people, time and budget. If you have nothing to add, write "None".
 - No payments.
 - Free plans only.
 - The study hall has a maximum capacity of 200 students per time slot.
+- The project is developed by a team of four students within the course period, with no additional budget for paid tools.
 
 ## Not in this version
 
