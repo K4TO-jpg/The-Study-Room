@@ -84,7 +84,9 @@ event's page lists its speakers, and each speaker's page lists their events.
 | Facilities and Facility categories | Many-to-many: one facility can belong to multiple categories, and one category can contain multiple facilities. |
 
 - **Our many-to-many:** Facilities and Facility categories. Each facility page (`/facilities/<slug>`) shows and links to its associated categories. Each category page (`/categories/<slug>`) shows and links to its associated facilities.
-- **Our drawing:** TODO: the line that shows the picture
+
+- **Our drawing:**
+![The Study Room content model](content-model.jpeg)
 
 ## Sitemap
 
