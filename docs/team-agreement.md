@@ -1,6 +1,7 @@
 For teams; a learner working alone can delete this file.
 
 # Team agreement
+**Written by:** Luka, Cato, Kato and Julia
 
 How your team works together. Every member reads it at the start, and you read it again when something
 goes wrong.
