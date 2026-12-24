@@ -2,6 +2,8 @@ For teams; a learner working alone can delete this file.
 
 # Design rationale
 
+Written by: Cato (Design & Accessibility lead).
+
 Why your site looks and behaves the way it does. It is read by whoever changes the design later, so
 they know what each choice protects.
 
@@ -102,9 +104,11 @@ events list and on each event's page.
 
 | Principle | What we did | Where it shows on our site |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| Fitts's Law | Large, well-spaced buttons make it easier for students to book a seat, especially on mobile devices. | Homepage and booking page. |
+| Visual hierarchy | Clear headings and a prominent booking button help students quickly find the most important information. | Homepage and information page. |
+| Signifiers | Available and full time slots are distinguished using clear text labels, not colour alone. | Booking page. |
+| Visibility of system status | Students can see the number of available seats, the booking progress and the confirmation of their reservation. | Booking page and confirmation state. |
+| Error prevention | Full time slots cannot be selected, and required fields have clear labels to prevent incomplete submissions. | Booking form. |
 
 ## Forms and feedback
 
