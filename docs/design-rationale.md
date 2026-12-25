@@ -157,17 +157,17 @@ event is full, the event now shows "Full", and the name and e-mail address stay 
 
 </td></tr></table>
 
-**Form:** TODO: the name of the form, and the page it is on
+**Form:** Study place reservation form on the booking page (`/booking`).
 
 | State | What the user sees |
 | --- | --- |
-| Empty | TODO: |
-| Pending | TODO: |
-| Invalid | TODO: |
-| Full | TODO: |
-| Failed | TODO: |
-| Repeated | TODO: |
-| Saved | TODO: |
+| Empty | The user sees the date and time slot selection and clearly labelled required fields for name, email address and student number. |
+| Pending | The booking button is temporarily disabled and a message indicates that the reservation is being processed. |
+| Invalid | Clear error messages appear next to missing or incorrect fields. Previously entered information is retained. |
+| Full | A message explains that the selected time slot is full. The user can select another time slot without re-entering personal details. |
+| Failed | An error message explains that the reservation could not be confirmed. The user can try again without losing entered information. |
+| Repeated | The user is informed that the same reservation has already been submitted. No duplicate reservation is created. |
+| Saved | A confirmation message shows that the reservation was successful, including the selected date and time slot. |
 
 ## What makes it our own
 
