@@ -1,5 +1,7 @@
 # Test report
 
+**Written by:** Cato
+
 What you learned by watching people use your site. It is read by whoever decides whether the site can
 go live, and later by whoever improves it.
 
@@ -35,13 +37,13 @@ library. Date of the test: 6 May 2026.
 
 </td></tr></table>
 
-- **Task:** TODO: the exact words you read to the person
-- **Who took part:** TODO: no name; say what they had seen of the site before
-- **Success:** TODO: what counts as success for the task
-- **Version of the site:** TODO:
-- **Device and browser:** TODO:
-- **Place:** TODO:
-- **Date of the test:** TODO: day, month and year
+- **Task:** "Book a study place at The Study Room for an available time slot. Use made-up personal details."
+- **Who took part:** Not tested yet. We plan to invite a fellow student outside our team who has not seen the website before.
+- **Success:** The participant selects an available time slot, enters the required reservation details and successfully completes the booking without assistance. The participant reaches the confirmation page and the reservation is saved.
+- **Version of the site:** Not tested yet. The test will take place on the team's live website.
+- **Device and browser:** Not yet confirmed.
+- **Place:** Not yet confirmed.
+- **Date of the test:** Not tested yet.
 
 ## What we saw
 
@@ -58,8 +60,8 @@ would ask; we watched one person.
 </td></tr></table>
 
 | # | Behaviour (what you saw) | Interpretation (what you think it means) | Uncertainty (what you are not sure of) |
-| --- | --- | --- | --- |
-| 1 | TODO: | TODO: | TODO: |
+|---|---|---|---|
+| 1 | Not tested yet. | No interpretation available yet. | No observations have been collected yet. |
 
 ## What we changed, and the retest
 
@@ -79,10 +81,11 @@ and a child without asking.
 
 </td></tr></table>
 
-- **Finding:** TODO: the number of the finding in the table above
-- **Fixed or not fixed:** TODO: with the reason
-- **What we changed:** TODO:
-- **Pull request:** TODO: its number after a #
+- **Finding:** Not tested yet. No findings have been recorded.
+- **Fixed or not fixed:** Not applicable yet because the usability test has not taken place.
+- **What we changed:** No changes based on usability testing have been made yet.
+- **Pull request:** Not available yet.
+- **Retest:** Not run yet. The same task will be tested again after the improvements have been implemented.
 
 ## The release check
 
@@ -99,9 +102,9 @@ see, and we fixed it. Decision: release, with one follow-up: a test with a scree
 
 </td></tr></table>
 
-- **Device and browser:** TODO:
-- **What we found with the keyboard only, and at phone width:** TODO:
-- **Our decision:** TODO: release, release with a named follow-up, or hold
+- **Device and browser:** Not run yet.
+- **What we found with the keyboard only, and at phone width:** Not run yet.
+- **Our decision:** Not run yet.
 
 ## Not tested yet
 
@@ -115,5 +118,6 @@ because of it. One or two rows are enough.
 </td></tr></table>
 
 | Not tested | What could go wrong because of it |
-| --- | --- |
-| TODO: | TODO: |
+|---|---|
+| The booking task and the informational task on the live website. | Students may experience difficulties completing a reservation or finding the information they need. |
+| Keyboard navigation, phone-width layouts and screen reader accessibility. | Students may encounter inaccessible controls, unclear focus indicators, unreadable content or difficulties completing tasks on mobile devices. |
