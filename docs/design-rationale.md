@@ -181,5 +181,6 @@ first. We kept the starter's form layout, because most of our users reserve on a
 
 </td></tr></table>
 
-- **What differs from the starter:** TODO: layout, fonts, images, words
-- **What we kept from the starter, and why it fits our users:** TODO:
+- **What differs from the starter:** Our design is tailored to students looking for a quiet study place during the exam period. The planned homepage has a prominent booking button, study-related images and clear information about the study hall. The booking page focuses on date selection, time slots and available seats. The green and warm ivory colour palette gives The Study Room its own visual identity.
+
+- **What we kept from the starter, and why it fits our users:** We kept the Hanken Grotesk font, responsive typography, spacing tokens and visible focus indicators. These choices support readability, consistency and accessibility on both phones and laptops.
