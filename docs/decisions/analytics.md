@@ -26,8 +26,8 @@ many people who open an event's page go on to reserve a seat (requirement R1).
 
 </td></tr></table>
 
-- **The question:** TODO: one sentence
-- **The need or requirement behind it:** TODO:
+- **The question:** Should The Study Room measure how students use the website, and which analytics tool should we use?
+- **The need or requirement behind it:** The team needs to understand how students use the website, particularly whether they reach the booking and confirmation pages (R1 and R2). We need to choose an analytics tool before deployment so that we can evaluate website usage.
 
 ## Options considered
 
@@ -44,9 +44,9 @@ opens an event's page.
 </td></tr></table>
 
 | Option | What it would give | What it would cost |
-| --- | --- | --- |
-| No analytics | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+|---|---|---|
+| No analytics | No additional tracking or maintenance. | No financial cost, but no insight into website usage. |
+| Vercel Web Analytics | Page views, popular pages and device information, with support already provided by the starter. | Free within the Hobby plan limits, with an estimated 30 minutes for setup and initial testing. |
 
 ## The decision
 
@@ -63,10 +63,10 @@ the browser's Network tab open, and saw the request named `view` that records a 
 
 </td></tr></table>
 
-- **We chose:** TODO:
-- **What we installed, and where its settings are:** TODO:
-- **How we checked that it does what we expected:** TODO:
-- **Who took part in the decision:** TODO:
+- **We chose:** Proposed choice: Vercel Web Analytics, pending team approval.
+- **What we installed, and where its settings are:** Not installed yet.
+- **How we checked that it does what we expected:** Not installed yet.
+- **Who took part in the decision:** Cato prepared the proposal. Team approval is pending.
 
 ## Why
 
@@ -81,8 +81,8 @@ will answer our question.
 
 </td></tr></table>
 
-- **Why we chose it:** TODO: each reason with what you checked
-- **What this evidence cannot tell us:** TODO:
+- **Why we chose it:** Vercel Web Analytics is our proposed choice because the starter already supports it, which reduces installation and maintenance effort. Page views can help us understand how often students reach the booking and confirmation pages.
+- **What this evidence cannot tell us:** Page views alone cannot tell us why students abandon the booking process, whether they experience difficulties, or exactly how many reservations are successfully saved. We will use usability tests and saved reservation records to evaluate these aspects.
 
 ## Consequences
 
@@ -96,11 +96,11 @@ leave the tool, we remove the setting and switch Analytics off in Vercel.
 
 </td></tr></table>
 
-- **Its cost in money and in time:** TODO:
-- **Who maintains it:** TODO:
-- **What we give up:** TODO: what you cannot learn, and what the free plan leaves out
-- **How we could leave the tool later:** TODO:
-- **The data it collects about our users, and whether it needs a cookie banner:** TODO:
+- **Its cost in money and in time:** No additional financial cost within the Vercel Hobby plan, which includes 50,000 events per month. We estimate 30 minutes for setup and initial testing and 10 minutes per week to review the analytics.
+- **Who maintains it:** Proposed responsibility: Cato reviews the analytics results, while Luka maintains the technical configuration.
+- **What we give up:** The Hobby plan does not support custom events and has a reporting window of one month. Page views alone cannot measure successful reservations or explain user behaviour.
+- **How we could leave the tool later:** Disable Web Analytics in the Vercel dashboard, remove the NEXT_PUBLIC_ANALYTICS setting and redeploy the website.
+- **The data it collects about our users, and whether it needs a cookie banner:** Vercel Web Analytics collects page views, referrers, approximate location, device and browser information. It does not use cookies. We do not expect a cookie banner to be necessary for this tool alone, but we will verify the privacy requirements before deployment. Names, email addresses and student numbers must not be sent to the analytics tool.
 
 ## Facts read on
 
@@ -114,8 +114,10 @@ limits change, so the date tells the next reader how old the facts are. Add a ro
 </td></tr></table>
 
 | Page | Its link | Read on |
-| --- | --- | --- |
-| TODO: | TODO: | TODO: date |
+|---|---|---|
+| Vercel Web Analytics – Overview | https://vercel.com/docs/analytics | 25 December 2026 |
+| Vercel Web Analytics – Limits and pricing | https://vercel.com/docs/analytics/limits-and-pricing | 25 December 2026 |
+| Vercel Web Analytics – Privacy | https://vercel.com/docs/analytics/privacy-policy | 25 December 2026 |
 
 ## Review when
 
@@ -129,4 +131,4 @@ because the free plan cannot answer that.
 
 </td></tr></table>
 
-TODO: when to review it.
+We will review this decision when we need to measure successful reservations directly, when the free plan limits are reached, or when the pricing or privacy conditions change.
