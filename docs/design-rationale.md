@@ -55,15 +55,42 @@ Contrast Checker. We chose a warm background because the library's own posters u
 
 | Colour (its name and value) | What it is used for |
 | --- | --- |
-| TODO: | TODO: |
-| TODO: | TODO: |
+| Forest green (`#243d35`) | Main text, headings and primary buttons. |
+| Muted green (`#465e53`) | Secondary text and supporting information. |
+| Warm ivory (`#f7f6f0`) | Main page background. |
+| Soft green-grey (`#b8c9bf`) | Borders and dividers. |
+| Deep green (`#305f4c`) | Links, focus indicators and information markers. |
+| Light blue (`#eaf0fd`) | Information and secondary backgrounds. |
+| Sage green (`#658c7a`) | Brand accents and success indicators. |
+| Soft sage (`#dce9df`) | Light decorative backgrounds. |
+| Pale sage (`#edf4ef`) | Success message backgrounds. |
+| Purple (`#705bfe`) | Additional accent colour. |
+| Light purple (`#ccc2ff`) | Additional decorative accents. |
+| Pale purple (`#f1eeff`) | Additional light backgrounds. |
+| Coral (`#ff6868`) | Error indicators. |
+| Light coral (`#ffb5b5`) | Additional error-related accents. |
+| Pale coral (`#fff0f0`) | Error message backgrounds. |
+| Yellow (`#ffcf11`) | Warning indicators. |
+| Light yellow (`#ffeeac`) | Additional warning-related accents. |
+| Pale yellow (`#fff9df`) | Warning message backgrounds. |
+| White (`#ffffff`) | Optional light surfaces. |
 
 | Text colour | Background colour | Contrast ratio | Measured with |
 | --- | --- | --- | --- |
-| TODO: | TODO: | TODO: | TODO: |
+| #243d35 | #f7f6f0 | 10.81:1 | WCAG contrast formula |
+| #ffffff | #243d35 | 11.71:1 | WCAG contrast formula |
+| #243d35 | #dce9df | 9.35:1 | WCAG contrast formula |
+| #465e53 | #f7f6f0 | 6.49:1 | WCAG contrast formula |
+| #305f4c | #f7f6f0 | 6.77:1 | WCAG contrast formula |
+| #243d35 | #edf4ef | 10.47:1 | WCAG contrast formula |
+| #243d35 | #fff0f0 | 10.58:1 | WCAG contrast formula |
+| #243d35 | #fff9df | 11.08:1 | WCAG contrast formula |
+| #243d35 | #eaf0fd | 10.25:1 | WCAG contrast formula |
+| #465e53 | #eaf0fd | 6.15:1 | WCAG contrast formula |
 
-- **Our fonts and sizes:** TODO:
-- **Why these colours and fonts fit our users:** TODO:
+- **Our fonts and sizes:** We use Hanken Grotesk for both headings and body text. Small text is 14 px, body text is 17 px, and larger text is 20 px. Heading sizes range from 24 px to 72 px, with the largest headings adapting to the screen width.
+
+- **Why these colours and fonts fit our users:** The green and warm ivory colour palette creates a calm and welcoming atmosphere that suits a study environment. Strong contrast improves readability, while the modern sans-serif font makes information easy to scan. Clear headings and prominent buttons help students find information and book a study place quickly.
 
 ## Layout at phone and laptop width
 
