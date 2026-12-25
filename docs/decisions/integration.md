@@ -25,8 +25,8 @@ a seat need to find the building (requirement R4).
 
 </td></tr></table>
 
-- **The question:** TODO: one sentence
-- **The need or requirement behind it:** TODO:
+- **The question:** Should The Study Room integrate an interactive map to help students find the study hall?
+- **The need or requirement behind it:** Students need to know where the study hall is located before visiting it. This supports R3. We need to decide how to present the location before building the study hall page.
 
 ## Options considered
 
