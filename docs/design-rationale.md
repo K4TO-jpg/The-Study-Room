@@ -106,8 +106,9 @@ laptop, the cards are three in a row and the filters stay visible on the left.
 
 | Page | On a phone (390 px wide) | On a laptop (1100 px wide) |
 | --- | --- | --- |
-| TODO: | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+| Homepage | The content is arranged in a single column. The booking button is prominently displayed, and navigation is accessible through a compact menu. | The introductory text and booking button are placed next to an image of the study hall. The navigation is visible at the top. |
+| Booking page | The date, time slot, available seats and personal details are displayed vertically. The booking button is easy to reach. | The date and time slot selection are displayed on the left, with the personal details and booking button on the right. |
+| Study hall | Location, opening hours, capacity and images are displayed below each other. | Information about the study hall is displayed on the left, with an image on the right. |
 
 ## The principles we applied
 
