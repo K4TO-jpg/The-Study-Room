@@ -51,9 +51,9 @@ no data to anyone, but a user must look up the way in another app.
 </td></tr></table>
 
 | Option | What it would give | What it would cost |
-| --- | --- | --- |
-| No integration | TODO: | TODO: |
-| TODO: | TODO: | TODO: |
+|---|---|---|
+| No integration | Display the address of the study hall as text. Students can look up directions themselves. | No additional financial cost and minimal maintenance, but less convenience for students. |
+| OpenStreetMap | An interactive map showing the location of the study hall directly on the website. | No expected financial cost for a standard map embed. We estimate 30–60 minutes for integration and testing. |
 
 ## The decision
 
@@ -70,10 +70,10 @@ laptop: the map shows the marker on the library.
 
 </td></tr></table>
 
-- **We chose:** TODO:
-- **What we installed, and where its settings are:** TODO:
-- **How we checked that it does what we expected:** TODO:
-- **Who took part in the decision:** TODO:
+- **We chose:** Proposed choice: integrate an OpenStreetMap map on the study hall page (/study-hall), pending team approval.
+- **What we installed, and where its settings are:** Not installed yet.
+- **How we checked that it does what we expected:** Not installed yet.
+- **Who took part in the decision:** Cato prepared the proposal. Team approval is pending.
 
 ## Why
 
@@ -88,8 +88,8 @@ us how many users would look at a map.
 
 </td></tr></table>
 
-- **Why we chose it:** TODO: each reason with what you checked
-- **What this evidence cannot tell us:** TODO:
+- **Why we chose it:** OpenStreetMap is our proposed choice because an interactive map can help students locate the study hall before their visit. It supports R3 and complements the written address without requiring a separate booking system or additional user input.
+- **What this evidence cannot tell us:** We do not yet know whether students find the interactive map more useful than a written address alone. We also need to test whether the map works correctly on mobile devices and is accessible. We will evaluate this through usability and accessibility tests.
 
 ## Consequences
 
@@ -103,12 +103,11 @@ privacy page says so. When the service is down, the page still shows the address
 
 </td></tr></table>
 
-- **The accounts it needs, and its cost in money and in time:** TODO:
-- **Who maintains it:** TODO:
-- **What we give up:** TODO:
-- **How we could leave the service later:** TODO:
-- **The personal data that leaves our site, and whether it needs a cookie banner:** TODO:
-- **What happens to our site when the service is down:** TODO:
+- **Its cost in money and in time:** No expected financial cost for a standard OpenStreetMap embed. We estimate 30–60 minutes for integration and testing.
+- **Who maintains it:** Proposed responsibility: Julia maintains the location information and Luka maintains the technical integration.
+- **What we give up:** We depend on an external map service and have limited control over its appearance and availability.
+- **How we could leave the tool later:** Remove the embedded map from the study hall page and keep the written address and directions available.
+- **The data it collects about our users, and whether it needs a cookie banner:** Loading the embedded map may share technical information, such as IP addresses and browser information, with the external map provider. No reservation details will be shared. We will verify the provider's privacy and cookie policies before deployment to determine whether consent is required.
 
 ## Facts read on
 
@@ -122,8 +121,10 @@ limits change, so the date tells the next reader how old the facts are. Add a ro
 </td></tr></table>
 
 | Page | Its link | Read on |
-| --- | --- | --- |
-| TODO: | TODO: | TODO: date |
+|---|---|---|
+| OpenStreetMap – Copyright and attribution | https://www.openstreetmap.org/copyright | 25 December 2026 |
+| OpenStreetMap – Privacy policy | https://osmfoundation.org/wiki/Privacy_Policy | 25 December 2026 |
+| OpenStreetMap – Tile usage policy | https://operations.osmfoundation.org/policies/tiles/ | 25 December 2026 |
 
 ## Review when
 
@@ -136,4 +137,4 @@ enough.
 
 </td></tr></table>
 
-TODO: when to review it.
+We will review this decision if the study hall location changes, if the map causes accessibility or performance issues, or if the provider's usage, pricing or privacy conditions change.
