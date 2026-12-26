@@ -17,8 +17,7 @@ import { cn } from '@/lib/utils'
 
 const LINKS = [
   { href: '/', label: 'Home' },
-  { href: '/workshops', label: 'Workshops' },
-  { href: '/clinics', label: 'Repair clinic' },
+  { href: '/rooms', label: 'study rooms' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ]
@@ -32,7 +31,6 @@ function currentFor(href: string, pathname: string): 'page' | 'true' | undefined
   if (pathname === href) return 'page'
   if (href === '/') return undefined
   if (pathname.startsWith(`${href}/`)) return 'true'
-  if (href === '/workshops' && pathname.startsWith('/topics/')) return 'true'
   return undefined
 }
 

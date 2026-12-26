@@ -1,4 +1,4 @@
-// The booking confirmation, /clinics/<slug>/booked?ref=<booking id>.<signature>. The booking form
+// The booking confirmation, /rooms/<slug>/booked?ref=<booking id>.<signature>. The booking form
 // opens it after a booking was saved. It says only what really happened: it shows the clinic and the
 // time of the booking named in the link, and only when the link's signature is right
 // (src/tasks/book-slot/receipt.ts). A link that is missing, changed or made up never claims a booking.
@@ -22,7 +22,7 @@ import { bookingIdFromRef } from '@/tasks/book-slot/receipt'
 export const dynamic = 'force-dynamic'
 
 // A confirmation is for one user: search engines should not list it.
-export const metadata: Metadata = { title: 'Booking confirmation', robots: { index: false } }
+export const metadata: Metadata = { title: 'Study place confirmation', robots: { index: false } }
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -49,11 +49,11 @@ export default async function BookedPage({ params, searchParams }: Props) {
   if (!confirmed) {
     return (
       <div className="pb-6">
-        <PageTitle title="Booking confirmation" tone="yellow" />
+        <PageTitle title="Study place confirmation" tone="yellow" />
         <Notice tone="warning" label="Please note" className="max-w-3xl">
           <p className="font-heading text-xl font-extrabold">We can&apos;t show this booking confirmation.</p>
-          <p>The link may be incomplete or out of date. The clinic&apos;s page shows its times and how many places each one has left.</p>
-          <ButtonLink href={`/clinics/${clinic.slug}`} variant="secondary" className="mt-2 w-fit">Back to the clinic</ButtonLink>
+          <p>The link may be incomplete or out of date. The study room&apos;s page shows its available times and study places.</p>
+          <ButtonLink href={`/rooms/${clinic.slug}`} variant="secondary" className="mt-2 w-fit">Back to the study room</ButtonLink>
         </Notice>
       </div>
     )
@@ -77,7 +77,7 @@ export default async function BookedPage({ params, searchParams }: Props) {
           shared and opened by someone else, counts once more. So read booking_saved as "confirmations
           seen": close to, but not exactly, the number of bookings (that number is in /admin). */}
       <TrackStep event="booking_saved" once={String(id)} />
-      <PageTitle title="Booking saved" />
+      <PageTitle title="Study place reserved" />
       <div className="grid max-w-3xl gap-block">
         <Notice tone="success" label="Saved" role="status">
           {/* "Your booking is saved." and the made-up-data notice: src/content/campus-cycle.ts. */}
@@ -91,7 +91,7 @@ export default async function BookedPage({ params, searchParams }: Props) {
         <section aria-labelledby="booking" className="framed grid gap-4 p-6 offset-mint">
           <h2 id="booking" className="text-xl">Your booking</h2>
           <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2">
-            <dt className="text-ink-soft">Clinic</dt>
+            <dt className="text-ink-soft">Study room</dt>
             <dd className="min-w-0 font-semibold [overflow-wrap:anywhere]">{clinic.name}</dd>
             <dt className="text-ink-soft">Time</dt>
             <dd className="font-semibold">{formatSlotTime(slot.startsAt)}</dd>
@@ -104,7 +104,7 @@ export default async function BookedPage({ params, searchParams }: Props) {
           </dl>
         </section>
         <div className="flex flex-wrap gap-3">
-          <ButtonLink href={`/clinics/${clinic.slug}`} variant="secondary">Back to the clinic</ButtonLink>
+          <ButtonLink href={`/rooms/${clinic.slug}`} variant="secondary">Back to the study room</ButtonLink>
           <ButtonLink href="/" variant="quiet">Home</ButtonLink>
         </div>
       </div>
