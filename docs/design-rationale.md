@@ -36,8 +36,15 @@ on the event's page, under the seats left, so that the user sees both at once.
 
 </td></tr></table>
 
-- **Our sketches:** TODO: the lines that show your pictures, or links to them
-- **What we changed between them:** TODO:
+- **Our sketches:**
+
+![Homepage sketches](sketch-homepage.jpeg)
+
+![Booking page sketches](sketch-booking.jpeg)
+
+![Information page sketches](sketch-info.jpeg)
+
+- **What we changed between them:** On laptop screens, we use a wider layout with text and images placed side by side. On phone screens, we arrange the content vertically in a single column. On the booking page, the time slot selection and reservation form are placed next to each other on laptops and below each other on phones. These changes improve readability and make the booking process easier on smaller screens.
 
 ## Palette and type
 
