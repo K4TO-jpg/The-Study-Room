@@ -15,6 +15,8 @@ import { Clinics } from './collections/Clinics'
 import { TimeSlots } from './collections/TimeSlots'
 import { Bookings } from './collections/Bookings'
 import { Repairs } from './collections/Repairs'
+import { Facilities } from './collections/Facilities'
+import { FacilityCategories } from './collections/FacilityCategories'
 import { Throttle } from './collections/Throttle'
 import { Members } from './collections/Members'
 import { SiteFacts } from './globals/SiteFacts'
@@ -52,7 +54,7 @@ const config = buildConfig({
     },
   },
   // Members: the optional members' area, off unless MEMBERS_AREA=on (src/lib/membersArea.ts).
-  collections: [Users, Media, Pages, Topics, Workshops, Clinics, TimeSlots, Bookings, Repairs, Throttle, Members],
+  collections: [Users, Media, Pages, Topics, Workshops, Clinics, TimeSlots, Bookings, Repairs, Facilities, FacilityCategories, Throttle, Members],
   globals: [SiteFacts],
   plugins: [vercelBlobStorage({
     enabled: Boolean(process.env.BLOB_READ_WRITE_TOKEN),
