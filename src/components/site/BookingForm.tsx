@@ -27,7 +27,6 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { MADE_UP_DATA_NOTICE } from '@/content/campus-cycle'
-import type { Repair } from '@/payload-types'
 import type { BookingField, BookingResult, BookingValues } from '@/tasks/book-slot/createBooking'
 import { saveBooking } from '@/tasks/book-slot/saveBooking'
 import { typedValues } from '@/tasks/book-slot/typedValues'
@@ -38,8 +37,6 @@ type BookingFormProps = {
   slots: SlotChoice[]
   // A random code the clinic page makes for this one form (see requestId in src/collections/Bookings.ts).
   requestId: string
-  // The clinic's repairs, the same records as the price list above the form. Used by W6 (below).
-  repairs: Pick<Repair, 'id' | 'name' | 'price'>[]
   // The member who is logged in, with the optional members' area on (src/lib/membersArea.ts): their
   // name ('' when their account has none) and their e-mail address, and nothing else. null when the
   // area is off or nobody is logged in, and then the form is the ordinary one.
@@ -174,7 +171,7 @@ export function BookingForm(props: BookingFormProps) {
           <Label htmlFor="note">
             Note <span className="font-normal text-ink-soft">(optional)</span>
           </Label>
-          <p id="note-hint" className="text-ink-soft">For example, what is wrong with your bicycle. At most 500 characters.</p>
+          <p id="note-hint" className="text-ink-soft">For example, any preferences or information about your study session. At most 500 characters.</p>
           <Textarea
             id="note"
             name="note"

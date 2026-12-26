@@ -126,7 +126,7 @@
       "path": "/topics/brakes-and-gears"
     },
     {
-      "path": "/clinics"
+      "path": "/rooms"
     },
     {
       "path": "/clinics/{test-clinic}",

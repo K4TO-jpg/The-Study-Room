@@ -17,8 +17,8 @@ import { SITE_NAME } from '../../src/content/campus-cycle'
 import { createBooking } from '../../src/tasks/book-slot/createBooking'
 import { allowRequest } from '../../src/tasks/book-slot/guards'
 import { bookingRef } from '../../src/tasks/book-slot/receipt'
-import ClinicPage, { generateMetadata as clinicMetadata } from '../../src/app/(site)/clinics/[slug]/page'
-import BookedPage from '../../src/app/(site)/clinics/[slug]/booked/page'
+import ClinicPage, { generateMetadata as clinicMetadata } from '../../src/app/(site)/rooms/[slug]/page'
+import BookedPage from '../../src/app/(site)/rooms/[slug]/booked/page'
 
 // These tests delete every booking, slot and clinic: never on a real database.
 refuseUnlessThrowAwayTestDatabase()
@@ -80,7 +80,7 @@ describe('example task 2: book a clinic slot', () => {
   beforeEach(async () => {
     await resetCollections(clean)
     await resetSiteFacts()
-    clinicId = (await p.create({ collection: 'clinics', data: { name: 'Test clinic', slug: 'test-clinic', day: 'Saturday', startTime: '15:00', endTime: '17:00', summary: 'Test instance: bring your bicycle.' } })).id
+    clinicId = (await p.create({ collection: 'clinics', data: { name: 'Test clinic', slug: 'test-clinic', day: 'Saturday', startTime: '15:00', endTime: '17:00', summary: 'Test instance: a quiet place to study.' } })).id
     otherClinicId = (await p.create({ collection: 'clinics', data: { name: 'Other clinic', slug: 'other-clinic', day: 'Saturday', startTime: '15:00', endTime: '17:00', summary: 'Test instance.' } })).id
   })
   afterAll(() => resetCollections(clean))
@@ -351,7 +351,7 @@ describe('example task 2: book a clinic slot', () => {
     const bookedPage = async (ref?: string, slug = 'test-clinic') =>
       text(renderToString(await BookedPage({ params: Promise.resolve({ slug }), searchParams: Promise.resolve(ref === undefined ? {} : { ref }) })))
 
-    it('the clinic page shows the clinic, its future slots in Brussels time with the places left, the price list above the form, and the form', async () => {
+    it('the study room page shows its future slots in Brussels time with the places left and the booking form', async () => {
       // Saturday 9 October 2027: 13:00 UTC is 15:00 in Brussels (summer time).
       const first = await slot(new Date('2027-10-09T13:00:00Z'))
       const second = await slot(new Date('2027-10-09T13:30:00Z'))
@@ -359,15 +359,11 @@ describe('example task 2: book a clinic slot', () => {
       await slot(new Date(Date.now() - DAY))
       await book({ timeSlot: String(second.id), name: 'Private Booker', email: 'private@campuscycle.example', note: 'Private note' })
       await book({ timeSlot: String(third.id) })
-      if (EXAMPLE.repairs) {
-        await p.create({ collection: 'repairs', data: { name: 'Check', price: 10 } })
-        await p.create({ collection: 'repairs', data: { name: 'Full service', price: 45, description: 'Everything checked and adjusted.' } })
-      }
       const html = await clinicPage()
       expect(html).toContain('<h1')
       expect(html).toContain('Test clinic')
       expect(html).toContain('Saturday 15:00–17:00')
-      expect(html).toContain('Test instance: bring your bicycle.')
+      expect(html).toContain('Test instance: a quiet place to study.')
       expect(html).toContain('Saturday 9 October, 15:00')
       expect(html).toMatch(/Saturday 9 October, 15:00.*2 places left/s)
       expect(html).toMatch(/Saturday 9 October, 15:30.*1 place left/s)
@@ -377,10 +373,8 @@ describe('example task 2: book a clinic slot', () => {
       // A full slot stays visible but cannot be chosen.
       expect(html).toMatch(new RegExp(`<input[^>]*disabled=""[^>]*value="${third.id}"|<input[^>]*value="${third.id}"[^>]*disabled=""`))
       expect(html).toMatch(new RegExp(`<input(?![^>]*disabled)[^>]*value="${first.id}"`))
-      // The price list, from the repair records, above the form; a description only where one exists.
-      if (EXAMPLE.repairs) expect(html).toMatch(/Check.*EUR 10.*Full service.*Everything checked and adjusted\..*EUR 45.*<form/s)
       // The form: the time group, persistent labels with required/optional in words, the notice, the button.
-      expect(html).toMatch(/<fieldset[^>]*>.*<legend[^>]*>.*Choose a time/s)
+      expect(html).toMatch(/<fieldset[^>]*>.*<legend[^>]*>.*Choose your study time/s)
       // The error box's links: "#timeSlot" goes to the whole group (its legend stays in view), and a
       // field keeps room above it for its label when a link scrolls to it.
       expect(html).toMatch(/<fieldset[^>]*id="timeSlot"[^>]*class="[^"]*scroll-mt-6/)
@@ -462,7 +456,7 @@ describe('example task 2: book a clinic slot', () => {
         expect(html, String(ref)).toContain(CANT_SHOW)
         expect(html, String(ref)).not.toContain('Your booking is saved')
         expect(html, String(ref)).not.toMatch(/9 October|16 October|Test Person/)
-        expect(html, String(ref)).toContain('href="/clinics/test-clinic"')
+        expect(html, String(ref)).toContain('href="/rooms/test-clinic"')
       }
     })
   })

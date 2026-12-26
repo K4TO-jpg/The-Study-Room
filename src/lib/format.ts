@@ -39,6 +39,7 @@ export function formatSlotTime(startsAt: string | Date): string {
   return `${day}, ${time}`
 }
 
+
 /** How many places a time slot still has, in words: "2 places left", "1 place left" or "Full". */
 export function placesLabel(placesLeft: number): string {
   if (placesLeft <= 0) return 'Full'
