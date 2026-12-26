@@ -97,7 +97,7 @@ leave the tool, we remove the setting and switch Analytics off in Vercel.
 </td></tr></table>
 
 - **Its cost in money and in time:** No additional financial cost within the Vercel Hobby plan, which includes 50,000 events per month. We estimate 30 minutes for setup and initial testing and 10 minutes per week to review the analytics.
-- **Who maintains it:** Proposed responsibility: Cato reviews the analytics results, while Luka maintains the technical configuration.
+- **Who maintains it:** Responsibility: Cato reviews the analytics results, while Luka maintains the technical configuration.
 - **What we give up:** The Hobby plan does not support custom events and has a reporting window of one month. Page views alone cannot measure successful reservations or explain user behaviour.
 - **How we could leave the tool later:** Disable Web Analytics in the Vercel dashboard, remove the NEXT_PUBLIC_ANALYTICS setting and redeploy the website.
 - **The data it collects about our users, and whether it needs a cookie banner:** Vercel Web Analytics collects page views, referrers, approximate location, device and browser information. It does not use cookies. We do not expect a cookie banner to be necessary for this tool alone, but we will verify the privacy requirements before deployment. Names, email addresses and student numbers must not be sent to the analytics tool.
