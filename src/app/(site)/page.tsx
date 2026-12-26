@@ -4,13 +4,18 @@ import { FramedCard } from '@/components/site/FramedCard'
 import { Hero } from '@/components/site/Hero'
 import { Notice } from '@/components/site/Notice'
 import { SITE_NAME } from '@/content/campus-cycle'
-import { formatWhen } from '@/lib/format'
+import { formatWhen, imageFrom } from '@/lib/format'
 import config from '@/payload.config'
 
 export const dynamic = 'force-dynamic'
 
 export default async function HomePage() {
   const payload = await getPayload({ config })
+  const picture = (await payload.find({
+    collection: 'media',
+    where: { filename: { equals: 'study-hall.png' } },
+    limit: 1,
+  })).docs[0]
 
   const home = (await payload.find({
     collection: 'pages',
@@ -28,6 +33,7 @@ export default async function HomePage() {
   return (
     <div className="grid gap-section pt-6 sm:pt-10">
       <Hero
+        image={imageFrom(picture)}
         title={home?.title ?? SITE_NAME}
         text={home?.intro ?? 'Find a study room and reserve your individual study place.'}
         actions={
