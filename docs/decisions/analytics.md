@@ -63,10 +63,10 @@ the browser's Network tab open, and saw the request named `view` that records a 
 
 </td></tr></table>
 
-- **We chose:** Proposed choice: Vercel Web Analytics, pending team approval.
+- **We chose:** Vercel Web Analytics.
 - **What we installed, and where its settings are:** Not installed yet.
 - **How we checked that it does what we expected:** Not installed yet.
-- **Who took part in the decision:** Cato prepared the proposal. Team approval is pending.
+- **Who took part in the decision:** Luka, Cato, Kato and Julia (26 December 2026).
 
 ## Why
 
@@ -81,7 +81,7 @@ will answer our question.
 
 </td></tr></table>
 
-- **Why we chose it:** Vercel Web Analytics is our proposed choice because the starter already supports it, which reduces installation and maintenance effort. Page views can help us understand how often students reach the booking and confirmation pages.
+- **Why we chose it:** Vercel Web Analytics is our choice because the starter already supports it, which reduces installation and maintenance effort. Page views can help us understand how often students reach the booking and confirmation pages.
 - **What this evidence cannot tell us:** Page views alone cannot tell us why students abandon the booking process, whether they experience difficulties, or exactly how many reservations are successfully saved. We will use usability tests and saved reservation records to evaluate these aspects.
 
 ## Consequences
