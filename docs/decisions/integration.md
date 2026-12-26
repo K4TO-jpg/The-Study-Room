@@ -70,10 +70,10 @@ laptop: the map shows the marker on the library.
 
 </td></tr></table>
 
-- **We chose:** Proposed choice: integrate an OpenStreetMap map on the study hall page (/study-hall), pending team approval.
+- **We chose:** Integrate an OpenStreetMap map on the study hall page (/study-hall).
 - **What we installed, and where its settings are:** Not installed yet.
 - **How we checked that it does what we expected:** Not installed yet.
-- **Who took part in the decision:** Cato prepared the proposal. Team approval is pending.
+- **Who took part in the decision:** Luka, Cato, Kato and Julia (26 December 2026).
 
 ## Why
 
@@ -88,7 +88,7 @@ us how many users would look at a map.
 
 </td></tr></table>
 
-- **Why we chose it:** OpenStreetMap is our proposed choice because an interactive map can help students locate the study hall before their visit. It supports R3 and complements the written address without requiring a separate booking system or additional user input.
+- **Why we chose it:** OpenStreetMap is our choice because an interactive map can help students locate the study hall before their visit. It supports R3 and complements the written address without requiring a separate booking system or additional user input.
 - **What this evidence cannot tell us:** We do not yet know whether students find the interactive map more useful than a written address alone. We also need to test whether the map works correctly on mobile devices and is accessible. We will evaluate this through usability and accessibility tests.
 
 ## Consequences
@@ -104,7 +104,7 @@ privacy page says so. When the service is down, the page still shows the address
 </td></tr></table>
 
 - **Its cost in money and in time:** No expected financial cost for a standard OpenStreetMap embed. We estimate 30–60 minutes for integration and testing.
-- **Who maintains it:** Proposed responsibility: Julia maintains the location information and Luka maintains the technical integration.
+- **Who maintains it:** Responsibility: Julia maintains the location information and Luka maintains the technical integration.
 - **What we give up:** We depend on an external map service and have limited control over its appearance and availability.
 - **How we could leave the tool later:** Remove the embedded map from the study hall page and keep the written address and directions available.
 - **The data it collects about our users, and whether it needs a cookie banner:** Loading the embedded map may share technical information, such as IP addresses and browser information, with the external map provider. No reservation details will be shared. We will verify the provider's privacy and cookie policies before deployment to determine whether consent is required.
