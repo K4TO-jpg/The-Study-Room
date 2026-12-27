@@ -44,7 +44,7 @@ on the event's page, under the seats left, so that the user sees both at once.
 
 ![Information page sketches](sketch-info.jpeg)
 
-- **What we changed between them:** On laptop screens, we use a wider layout with text and images placed side by side. On phone screens, we arrange the content vertically in a single column. On the booking page, the time slot selection and reservation form are placed next to each other on laptops and below each other on phones. These changes improve readability and make the booking process easier on smaller screens.
+- **What we changed between them:** On laptop screens, introductory texts and images are placed side by side. On phone screens, the content is arranged vertically in a single column. The navigation wraps across two rows on smaller screens to keep all links visible. On the study room detail page, practical information is displayed next to the booking section on laptops and above it on phones. These choices improve readability and make the website easier to use on smaller screens.
 
 ## Palette and type
 
@@ -94,6 +94,10 @@ Contrast Checker. We chose a warm background because the library's own posters u
 | #243d35 | #fff9df | 11.08:1 | WCAG contrast formula |
 | #243d35 | #eaf0fd | 10.25:1 | WCAG contrast formula |
 | #465e53 | #eaf0fd | 6.15:1 | WCAG contrast formula |
+| #465e53 | #dce9df | 5.61:1 | WCAG contrast formula |
+| #305f4c | #dce9df | 5.85:1 | WCAG contrast formula |
+| #465e53 | #edf4ef | 6.29:1 | WCAG contrast formula |
+| #243d35 | #ffeeac | 10.08:1 | WCAG contrast formula |
 
 - **Our fonts and sizes:** We use Hanken Grotesk for both headings and body text. Small text is 14 px, body text is 17 px, and larger text is 20 px. Heading sizes range from 24 px to 72 px, with the largest headings adapting to the screen width.
 
@@ -188,6 +192,6 @@ first. We kept the starter's form layout, because most of our users reserve on a
 
 </td></tr></table>
 
-- **What differs from the starter:** Our design is tailored to students looking for a quiet study place during the exam period. The planned homepage has a prominent booking button, study-related images and clear information about the study hall. The booking page focuses on date selection, time slots and available seats. The green and warm ivory colour palette gives The Study Room its own visual identity.
+- **What differs from the starter:** We transformed the bicycle-themed starter into a website for students looking for a quiet study place during the exam period. We introduced a book icon, a new tagline, study-related texts and an AI-generated image of a study hall. We replaced decorative red and purple shadows on the main study room pages with green accents and adapted the header, footer, homepage and study room pages to create a consistent visual identity.
 
-- **What we kept from the starter, and why it fits our users:** We kept the Hanken Grotesk font, responsive typography, spacing tokens and visible focus indicators. These choices support readability, consistency and accessibility on both phones and laptops.
+- **What we kept from the starter, and why it fits our users:** We kept the Hanken Grotesk font, responsive typography, spacing tokens, visible keyboard focus indicators and the existing responsive layout. We retained yellow warning messages to distinguish important system feedback from decorative colours. These choices support readability, accessibility and consistency on both phones and laptops.
