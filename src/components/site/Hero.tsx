@@ -8,7 +8,7 @@ import Image from 'next/image'
 import type { ReactNode } from 'react'
 
 // W4: put your own name in this tagline
-const TAGLINE = 'Bicycle workshops on campus · a site by the Campus Cycle team'
+const TAGLINE = 'Your space to focus'
 
 type HeroProps = {
   title: string
@@ -28,7 +28,7 @@ export function Hero({ title, text, actions, image }: HeroProps) {
       </div>
       {image && (
         // The frame and its solid offset are the course's look for a featured picture.
-        <div className="framed relative aspect-[4/3] overflow-hidden offset-purple [--offset-size:10px]">
+        <div className="framed relative aspect-[4/3] overflow-hidden offset-mint [--offset-size:6px]">
           <Image
             src={image.src}
             alt={image.alt}
