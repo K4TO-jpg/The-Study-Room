@@ -24,7 +24,7 @@ export const dynamic = 'force-dynamic'
 
 // The clinic's picture, from the media library (the seed uploads it). To use another one, upload it
 // in /admin and put its file name here.
-const CLINIC_IMAGE = 'clinic-tools'
+const CLINIC_IMAGE = 'study-hall.png'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -105,7 +105,7 @@ export default async function ClinicPage({ params }: Props) {
 
       <div className="grid gap-block lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start">
         {/* First in the page (a phone shows it first), on the right on wide screens. */}
-        <section aria-labelledby="facts" className="framed grid gap-4 p-6 offset-coral lg:col-start-2 lg:row-start-1">
+        <section aria-labelledby="facts" className="framed grid gap-4 p-6 offset-mint lg:col-start-2 lg:row-start-1">
           <h2 id="facts" className="text-xl">At a glance</h2>
           <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2">
             <dt className="text-ink-soft">When</dt>
@@ -143,7 +143,8 @@ export default async function ClinicPage({ params }: Props) {
                 />
               </section>
             )}
-          <section aria-labelledby="book" className="framed grid gap-5 p-5 offset-coral sm:p-8">
+
+          <section aria-labelledby="book" className="framed grid gap-5 p-5 offset-mint sm:p-8">
             <h2 id="book" className="text-2xl">Book a time slot</h2>
             {slots.length === 0 ? (
               <Notice tone="warning" label="No times yet">

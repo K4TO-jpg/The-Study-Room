@@ -45,6 +45,20 @@ library. Date of the test: 6 May 2026.
 - **Place:** Not yet confirmed.
 - **Date of the test:** Not tested yet.
 
+### Planned informational task
+
+- **Task:** "You want to study at The Study Room during the exam period. Find out where it is located, when it is open and what facilities are available."
+- **Success:** The participant finds the requested information without assistance and can explain where and when they can study.
+- **Status:** Not tested yet. This task will be tested during the final release check.
+
+### Planned testing method
+
+- Ask the participant to complete the task without giving instructions about which buttons or pages to use.
+- Observe where the participant hesitates, makes mistakes or asks for help.
+- Record observations separately from interpretations and uncertainties.
+- Ask what was clear, what was confusing and what could be improved.
+- Use fictional personal details for reservations.
+
 ## What we saw
 
 <table width="100%"><tr></tr><tr><td>
@@ -106,6 +120,16 @@ see, and we fixed it. Decision: release, with one follow-up: a test with a scree
 - **What we found with the keyboard only, and at phone width:** Not run yet.
 - **Our decision:** Not run yet.
 
+### Preliminary local accessibility checks
+- **Date:** 27 December 2026.
+- **Tested by:** Cato, Design & Accessibility lead.
+- **Environment:** Local development website, using Google Chrome on a MacBook.
+- **Keyboard navigation:** The skip-to-main-content link works. Navigation links and buttons can be reached and activated using the keyboard. Focus indicators are clearly visible.
+- **Mobile layout:** The homepage, study room overview and study room detail page were visually checked at 390 px. Text remains readable, images are displayed below the introductory text and no clipped content was observed.
+- **Automated checks:** Lint, typecheck and all 18 automated tests passed.
+
+These preliminary checks do not replace the final usability test or release check on the live website.
+
 ## Not tested yet
 
 <table width="100%"><tr></tr><tr><td>
@@ -119,5 +143,5 @@ because of it. One or two rows are enough.
 
 | Not tested | What could go wrong because of it |
 |---|---|
-| The booking task and the informational task on the live website. | Students may experience difficulties completing a reservation or finding the information they need. |
-| Keyboard navigation, phone-width layouts and screen reader accessibility. | Students may encounter inaccessible controls, unclear focus indicators, unreadable content or difficulties completing tasks on mobile devices. |
+| The complete booking and informational tasks on the live website. | Students may experience difficulties completing a reservation or finding the information they need. |
+| Keyboard-only completion of both user tasks, final mobile testing and screen reader accessibility. | Some controls or feedback messages may be inaccessible to users who rely on assistive technology. |

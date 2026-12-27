@@ -57,7 +57,7 @@ export default async function HomePage() {
                 <FramedCard
                   title={room.name}
                   href={`/rooms/${room.slug}`}
-                  accent="coral"
+                  accent="mint"
                   headingLevel="h2"
                 >
                   <p className="font-semibold">{formatWhen(room)}</p>
