@@ -14,11 +14,11 @@ export const dynamic = 'force-dynamic'
 
 // The clinic's picture, from the media library (the seed uploads it). To use another one, upload it
 // in /admin and put its file name here.
-const CLINIC_IMAGE = 'clinic-tools'
+const CLINIC_IMAGE = 'study-hall.png'
 
 export const metadata: Metadata = {
-  title: 'Repair clinic',
-  description: 'Book a time slot at the Campus Cycle repair clinic and bring your bicycle for a check or a repair.',
+  title: 'Study rooms',
+  description: 'Find a quiet study space and reserve your individual study place during the exam period.',
 }
 
 export default async function ClinicsPage() {
@@ -30,22 +30,21 @@ export default async function ClinicsPage() {
   return (
     <div className="pb-6">
       <PageTitle
-        title="Repair clinic"
-        intro="Bring your bicycle to the clinic for a check or a repair. Book a time slot first, so we are ready for you."
+        title="Study rooms"
+        intro="Find a quiet and comfortable study space during the exam period. Choose an available time slot and reserve your study place free of charge."
         image={imageFrom(picture)}
-      />
+/>
+      
       {clinics.length === 0 ? (
         <Notice tone="warning" label="Not open yet" className="max-w-3xl">
-          <p className="font-heading text-xl font-extrabold">The repair clinic opens soon</p>
-          <p>When it opens, you can book a time slot on this page and bring your bicycle for a check or a repair.</p>
-          <p>Until then, you can learn to do it yourself in a workshop.</p>
-          <ButtonLink href="/workshops" variant="secondary" className="mt-2 w-fit">Find a workshop</ButtonLink>
+            <p className="font-heading text-xl font-extrabold">Our study room opens soon</p>
+            <p>Available study places and time slots will appear here as soon as they are added.</p>
         </Notice>
       ) : (
         <ul className="grid max-w-3xl gap-block">
           {clinics.map((clinic) => (
             <li key={clinic.id} className="grid">
-              <FramedCard title={clinic.name} href={`/rooms/${clinic.slug}`} accent="coral" headingLevel="h2">
+              <FramedCard title={clinic.name} href={`/rooms/${clinic.slug}`} accent="mint" headingLevel="h2">
                 <p className="font-semibold">{formatWhen(clinic)}</p>
                 <p>{clinic.summary}</p>
                 <ButtonLink href={`/rooms/${clinic.slug}`} className="w-fit">Book a time slot</ButtonLink>

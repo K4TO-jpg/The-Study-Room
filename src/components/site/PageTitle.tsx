@@ -17,14 +17,14 @@ type PageTitleProps = {
   tone?: keyof typeof TONES
   image?: { src: string; alt: string } | null
   // The colour of the picture's offset: coral for the clinic, purple for the workshops.
-  imageAccent?: 'coral' | 'purple'
+  imageAccent?: 'coral' | 'purple' | 'mint'
   // Optional small things under the intro, for example badges.
   children?: ReactNode
   // For example a smaller top margin when a "Workshops ›" line (ParentLink) sits above the title.
   className?: string
 }
 
-export function PageTitle({ title, intro, tone = 'mint', image, imageAccent = 'coral', children, className }: PageTitleProps) {
+export function PageTitle({ title, intro, tone = 'mint', image, imageAccent = 'mint', children, className }: PageTitleProps) {
   return (
     <header
       className={cn(
@@ -43,7 +43,11 @@ export function PageTitle({ title, intro, tone = 'mint', image, imageAccent = 'c
         <div
           className={cn(
             'framed relative aspect-[3/2] overflow-hidden [--offset-size:8px]',
-            imageAccent === 'purple' ? 'offset-purple' : 'offset-coral',
+            imageAccent === 'purple'
+              ? 'offset-purple'
+              : imageAccent === 'coral'
+                ? 'offset-coral'
+                : 'offset-mint',
           )}
         >
           <Image src={image.src} alt={image.alt} fill sizes="(min-width: 768px) 24rem, 100vw" className="object-cover" />
