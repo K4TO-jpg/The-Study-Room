@@ -5,6 +5,7 @@ import * as migration_20261004_173034_latest_end from './20261004_173034_latest_
 import * as migration_20261004_205526_booking_request_id from './20261004_205526_booking_request_id';
 import * as migration_20261004_222941_members_area from './20261004_222941_members_area';
 import * as migration_20261225_213306 from './20261225_213306';
+import * as migration_20261227_195859_openstreetmap_location from './20261227_195859_openstreetmap_location';
 
 export const migrations = [
   {
@@ -40,6 +41,11 @@ export const migrations = [
   {
     up: migration_20261225_213306.up,
     down: migration_20261225_213306.down,
-    name: '20261225_213306'
+    name: '20261225_213306',
+  },
+  {
+    up: migration_20261227_195859_openstreetmap_location.up,
+    down: migration_20261227_195859_openstreetmap_location.down,
+    name: '20261227_195859_openstreetmap_location'
   },
 ];

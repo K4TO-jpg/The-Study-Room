@@ -15,6 +15,7 @@ import { ButtonLink } from '@/components/site/ButtonLink'
 import { Notice } from '@/components/site/Notice'
 import { PageTitle } from '@/components/site/PageTitle'
 import { ParentLink } from '@/components/site/ParentLink'
+import { StudyHallMap } from '@/components/site/StudyHallMap'
 import { formatSlotTime, formatWhen, imageFrom } from '@/lib/format'
 import { membersAreaOn, signedInMember } from '@/lib/membersArea'
 import config from '@/payload.config'
@@ -130,7 +131,18 @@ export default async function ClinicPage({ params }: Props) {
             <p className="max-w-(--container-reading)">{clinic.summary}</p>
             {/* W5: show the clinic's "What to bring" list here, the same way this page shows its prices below. */}
           </section>
-
+          {facts.place &&
+            typeof facts.mapLatitude === 'number' &&
+            typeof facts.mapLongitude === 'number' && (
+              <section aria-labelledby="location" className="grid gap-3">
+                <h2 id="location" className="text-2xl">Location</h2>
+                <StudyHallMap
+                  address={facts.place}
+                  latitude={facts.mapLatitude}
+                  longitude={facts.mapLongitude}
+                />
+              </section>
+            )}
           <section aria-labelledby="book" className="framed grid gap-5 p-5 offset-coral sm:p-8">
             <h2 id="book" className="text-2xl">Book a time slot</h2>
             {slots.length === 0 ? (
