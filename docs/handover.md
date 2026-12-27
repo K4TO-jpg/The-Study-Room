@@ -1,5 +1,7 @@
 # Hand-over
 
+Written by: Cato (ranked priorities and measures).
+
 Everything the next owner of this site needs. Never write a
 password, a secret or a connection string in this file.
 
@@ -100,11 +102,13 @@ Test it before the library announces the site.
 
 </td></tr></table>
 
-1. TODO: the first thing to build next, and what users lose without it
-2. TODO: the next one, and what users lose without it
+1. Complete and verify the booking process. Students need to be able to reserve a study place without uncertainty.
+2. Complete and verify the information pages so students can prepare their visit.
+3. Multiple study locations: students currently have no choice between different locations.
+4. Personal user accounts: students cannot manage their reservations through a personal account. This is a lower priority because booking without an account reduces friction.
 
-- **What does not work yet, or could break:** TODO:
-- **What to do about it:** TODO:
+- **What does not work yet, or could break:** The complete booking process and the accessibility of both user tasks have not yet been verified on the live website.
+- **What to do about it:** Complete the usability tests, check all requirements in D2, resolve important findings from D6 and update this ranked list before the final hand-in.
 
 ## How you will know it works
 
@@ -118,8 +122,9 @@ before an event, do the reservation task yourself on the live site.
 
 </td></tr></table>
 
-- TODO: what is counted, where it is read, and the number that makes the owner act
-- TODO: a second measure, in the same way
+- Booking reliability: make 1 test reservation every week during the exam period and check whether it appears under Bookings in the CMS. If 1 booking fails, investigate and repair the booking process.
+- Booking page views: check Vercel Analytics every week during the exam period. If there are 0 visits in 7 days, check the navigation and analytics configuration.
+- Accessibility: test both user tasks using only the keyboard and at 390 px every time the design changes. If 1 task cannot be completed, investigate and fix the accessibility problem.
 
 How to run, change and deploy the site safely:
 
