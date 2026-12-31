@@ -1,6 +1,6 @@
 // The frame around every public page: the font, the colours (globals.css), the header with the menu,
 // the page itself in <main>, and the footer. The admin (/admin) has its own frame in (payload).
-import { Analytics } from '@vercel/analytics/next'
+import { Analytics } from './analytics'
 import type { Metadata } from 'next'
 import { Hanken_Grotesk } from 'next/font/google'
 import type { ReactNode } from 'react'

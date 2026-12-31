@@ -8,6 +8,14 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        headers: [{ key: 'Referrer-Policy', value: 'strict-origin' }],
+      },
+    ]
+  },
   // The build checks the types of every file, the tests too. In a site that is no longer the Campus
   // Cycle example, the starter's tests of the example are left out (scripts/lib/starterTests.mjs).
   ...(starterTests() === 'site' ? { typescript: { tsconfigPath: SITE_TSCONFIG } } : {}),
