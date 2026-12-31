@@ -1,16 +1,13 @@
 import type { GlobalConfig } from 'payload'
 import { anyone, editorsOnly } from '../access'
 
-// The facts that several pages show: one record, so each fact has one source. An editor changes the
-// pricing rule here once, and the home page and every workshop page show the new text at once.
-// A "global" is a record that exists exactly once (there is one set of site facts, not a list).
+// Shared site facts managed centrally in Payload.
 export const SiteFacts: GlobalConfig = {
   slug: 'site-facts',
   label: 'Site facts',
   admin: {
     description: 'Change these here, once: every page reads them from here.',
   },
-  // The same as the Pages: anyone may read them, only editors may change them.
   access: {
     read: anyone,
     update: editorsOnly,
@@ -29,7 +26,25 @@ export const SiteFacts: GlobalConfig = {
       type: 'text',
       required: true,
       admin: {
-        description: 'Where the workshops and the clinic are. Shown on the Contact page and on every workshop page.',
+        description: 'Address or location shown on the website.',
+      },
+    },
+    {
+      name: 'mapLatitude',
+      type: 'number',
+      min: -85,
+      max: 85,
+      admin: {
+        description: 'Latitude of the study hall for OpenStreetMap.',
+      },
+    },
+    {
+      name: 'mapLongitude',
+      type: 'number',
+      min: -180,
+      max: 180,
+      admin: {
+        description: 'Longitude of the study hall for OpenStreetMap.',
       },
     },
     {

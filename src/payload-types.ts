@@ -77,6 +77,8 @@ export interface Config {
     timeSlots: TimeSlot;
     bookings: Booking;
     repairs: Repair;
+    facilities: Facility;
+    'facility-categories': FacilityCategory;
     throttle: Throttle;
     members: Member;
     'payload-kv': PayloadKv;
@@ -94,6 +96,9 @@ export interface Config {
     timeSlots: {
       bookings: 'bookings';
     };
+    'facility-categories': {
+      facilities: 'facilities';
+    };
   };
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
@@ -105,6 +110,8 @@ export interface Config {
     timeSlots: TimeSlotsSelect<false> | TimeSlotsSelect<true>;
     bookings: BookingsSelect<false> | BookingsSelect<true>;
     repairs: RepairsSelect<false> | RepairsSelect<true>;
+    facilities: FacilitiesSelect<false> | FacilitiesSelect<true>;
+    'facility-categories': FacilityCategoriesSelect<false> | FacilityCategoriesSelect<true>;
     throttle: ThrottleSelect<false> | ThrottleSelect<true>;
     members: MembersSelect<false> | MembersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
@@ -444,6 +451,43 @@ export interface Repair {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "facilities".
+ */
+export interface Facility {
+  id: number;
+  name: string;
+  /**
+   * The last part of the web address, for example repair-a-puncture. Use lowercase letters, digits and hyphens.
+   */
+  slug: string;
+  description?: string | null;
+  image?: (number | null) | Media;
+  categories?: (number | FacilityCategory)[] | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "facility-categories".
+ */
+export interface FacilityCategory {
+  id: number;
+  name: string;
+  /**
+   * The last part of the web address, for example repair-a-puncture. Use lowercase letters, digits and hyphens.
+   */
+  slug: string;
+  description?: string | null;
+  facilities?: {
+    docs?: (number | Facility)[];
+    hasNextPage?: boolean;
+    totalDocs?: number;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "throttle".
  */
 export interface Throttle {
@@ -511,6 +555,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'repairs';
         value: number | Repair;
+      } | null)
+    | ({
+        relationTo: 'facilities';
+        value: number | Facility;
+      } | null)
+    | ({
+        relationTo: 'facility-categories';
+        value: number | FacilityCategory;
       } | null)
     | ({
         relationTo: 'throttle';
@@ -717,6 +769,31 @@ export interface RepairsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "facilities_select".
+ */
+export interface FacilitiesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  description?: T;
+  image?: T;
+  categories?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "facility-categories_select".
+ */
+export interface FacilityCategoriesSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  description?: T;
+  facilities?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "throttle_select".
  */
 export interface ThrottleSelect<T extends boolean = true> {
@@ -801,9 +878,17 @@ export interface SiteFact {
    */
   pricingRule: string;
   /**
-   * Where the workshops and the clinic are. Shown on the Contact page and on every workshop page.
+   * Address or location shown on the website.
    */
   place: string;
+  /**
+   * Latitude of the study hall for OpenStreetMap.
+   */
+  mapLatitude?: number | null;
+  /**
+   * Longitude of the study hall for OpenStreetMap.
+   */
+  mapLongitude?: number | null;
   /**
    * Shown on the Contact page.
    */
@@ -818,6 +903,8 @@ export interface SiteFact {
 export interface SiteFactsSelect<T extends boolean = true> {
   pricingRule?: T;
   place?: T;
+  mapLatitude?: T;
+  mapLongitude?: T;
   email?: T;
   updatedAt?: T;
   createdAt?: T;
