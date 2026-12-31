@@ -878,9 +878,17 @@ export interface SiteFact {
    */
   pricingRule: string;
   /**
-   * Where the workshops and the clinic are. Shown on the Contact page and on every workshop page.
+   * Address or location shown on the website.
    */
   place: string;
+  /**
+   * Latitude of the study hall for OpenStreetMap.
+   */
+  mapLatitude?: number | null;
+  /**
+   * Longitude of the study hall for OpenStreetMap.
+   */
+  mapLongitude?: number | null;
   /**
    * Shown on the Contact page.
    */
@@ -895,6 +903,8 @@ export interface SiteFact {
 export interface SiteFactsSelect<T extends boolean = true> {
   pricingRule?: T;
   place?: T;
+  mapLatitude?: T;
+  mapLongitude?: T;
   email?: T;
   updatedAt?: T;
   createdAt?: T;
